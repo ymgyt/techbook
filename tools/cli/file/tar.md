@@ -1,5 +1,11 @@
 # tar
 
+* filesystem tree をbyte stream にシリアライズするためのprotocol
+  * metadataにfile objectの情報をのせられる
+  * symlink, dir, permission, ...
+
+* 512byte 単位の"record" stream
+
 * archive(fileをまとめる)したあとに圧縮するのが一般的なので`.tar.gz`だったり、`tgz`になる
 
 ## UnArchive

@@ -29,6 +29,12 @@ gpg --edit-key $KEY_ID
 gpg --export armor $KEY_ID
 ```
 
+### 鍵の確認
+
+```sh
+gpg --list-secret-keys --keyid-format LONG
+```
+
 ### Git configuration
 
 ```sh

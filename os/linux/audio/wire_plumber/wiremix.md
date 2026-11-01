@@ -1,0 +1,6 @@
+# wiremix
+
+```sh
+# TUI
+wiremix
+```
