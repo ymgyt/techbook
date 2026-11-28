@@ -1,33 +1,12 @@
 # Alacritty
 
-## install
+## Config
 
-### srcからbuildする
-
+```sh
+# 透過率の動的変更
+alacritty msg config 'window.opacity=0.8'
+alacritty msg config 'colors.transparent_background_colors=true'
 ```
-git clone https://github.com/alacritty/alacritty
-cd alacritty/alacritty
-git checkout <version>
-
-cargo install --path . --force
-```
-
-### macOS
-
-```
-make app
-cp -r target/release/osx/Alacritty.app /Applications/
-```
-
-
-## config
-
-githubのreleaseに含まれている。  
-
-* `$HOME/.config/alacritty/alacritty.yml`に置いておく。
-* `$HOME/.alacritty.yml` もみにいってくれる。
-
-最近tomlにかわったぽい。  
 
 ## debug
 

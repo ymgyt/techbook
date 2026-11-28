@@ -50,3 +50,13 @@ git-fetch-with-cli = true
 * `git-fetch-with-cli`: registryからのfetchに`git`を利用するかどうか
   * falseの場合はcargoのbuiltinのgitが使われる
   * trueにしたいのは、認証を`git`にまかせたいから
+
+## `[registry]`
+
+```toml
+[registry]
+global-min-publish-age = "3 days"
+```
+
+* `CARGO_RESOLVER_INCOMPATIBLE_PUBLISH_AGE=allow cargo update clap`
+  * 無視したい場合

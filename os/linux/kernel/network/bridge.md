@@ -1,5 +1,7 @@
 # Bridge
 
+net_device で受信した ethernet frameを別の net_device から送り出す仕組み
+
 ## Memo
 
 * VM eth0 - tap1 - br0 

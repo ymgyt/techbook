@@ -1,5 +1,11 @@
 # Rust Release History
 
+* [2026/11/12 1.100.0](https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/)
+  * Never type stabilized
+  * Allocator api stabilized
+  * cargo unused dependencies lint
+  * cargo dependency cooldowns 導入
+
 * [2026/08/20 1.98.0](https://blog.rust-lang.org/2026/08/20/Rust-1.98.0/)
   * `core::fmt::NumBuffer` が追加
   * `f64` に `algebraic_add()` が追加
