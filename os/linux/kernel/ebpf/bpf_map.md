@@ -3,8 +3,11 @@
 * kernelにloadされたbpf programとuser spaceのprogramが通信するためのきこう
 * `include/linux/uapi/bpf.h`の`enum bpf_map_type`に定義されている
 * userspaceからは`bpf` syscallでcreate/update等の操作を行う
+  * fdが帰る
+  * bpffs pin 等、なんらか参照されていると保持される
 * HashMap
   * keyとvalueの型はmap typeで決まる
+* BPF programからはload時に参照が解決される
 
 
 ## HashMap

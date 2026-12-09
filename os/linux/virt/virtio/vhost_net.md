@@ -2,6 +2,7 @@
 
 * host側のkernel module/driver
 * guest virtio-net がnotify したあと、VM ExitでQEMUがqueueを処理するのではなく、vhost_netが直接処理する
+  * host側のvirqueueのメモリをtapで書き出す処理を委譲したいのがアイデア
 * QEMUが `/dev/vhost-net` を open/ioctl で設定する、virtio-net backend module
 * eventfd の仕組みを使い、vhost-netはeventfd を pollしている
 
