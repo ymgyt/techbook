@@ -74,19 +74,15 @@ make \
 # 依存をsetup
 nix develop github:ymgyt/drivers
 
-# ccはgcc wrapperを想定
-# clangはunwrappedだけど、ccはglibcをみせたいのでwrapperがほしい
-which cc
-/nix/store/r9wbjib6xxjkyb9yvjvrkl4sq61i2lyn-gcc-wrapper-15.2.0/bin/cc
+ let args = ($env.KERNEL_MAKE_ARGS | split row ' ')
 
-make HOSTCC=cc LLVM=1 defconfig
-make HOSTCC=cc LLVM=1 prepare
-
-bear -- make HOSTCC=cc LLVM=1 -j8
-# compile_commands.jsonができる
-
-# clangdがみえている
-hx --health c
+make ...$args defconfig
+make ...$args rustavailable
+scripts/config --enable RUST
+make ...$args olddefconfig
+make ...$args prepare
+make ...$args -j8 compile_commands.json
+make ...$args rust-analyzer
 ```
 
 ### HOSTCC
