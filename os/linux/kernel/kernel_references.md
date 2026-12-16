@@ -18,3 +18,10 @@
 * [Linux Network Subsystem in 30 Days](https://biefy.github.io/books/linux-net/index.html)
   * 神解説記事
 * [VA パケット受信処理 Ethernetドライバポーリング処理編](https://www.valinux.co.jp/blog/entry/20241212)
+* [VA パケット受信処理 IPレイヤーにおける受信処理](https://www.valinux.co.jp/blog/entry/20250515)
+* [VA マルチキュー受信処理 仕組み解剖編](https://www.valinux.co.jp/blog/entry/20260226)
+* [VA Netlink](https://www.valinux.co.jp/blog/entry/20260219)
+
+## Sync
+
+* [VA lockdep機構解説](https://www.valinux.co.jp/blog/entry/20200820)
