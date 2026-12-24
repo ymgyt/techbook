@@ -37,3 +37,10 @@ Receive Side Scaling
 ## RPS
 
 Receive Packet Steering
+
+
+## TSO
+
+TCP Segmentation Offload
+
+誰がuserspaceのbufferをpacketで送信できる単位(MTU)に分割するか？に対して、NICで実装すること
