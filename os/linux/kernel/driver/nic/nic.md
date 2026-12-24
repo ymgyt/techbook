@@ -32,3 +32,8 @@ frame受信時点では物理NICがわかっている。そこで、VLAN Tagが�
 Receive Side Scaling
 
 * NIC内にMulti Queueがある場合に、4tuple(src/dst IP src/dst Port) でhashとって、packetの受信queueを振り分けること
+
+
+## RPS
+
+Receive Packet Steering
