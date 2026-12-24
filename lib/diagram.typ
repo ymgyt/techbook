@@ -5,6 +5,7 @@
 #let row = 24
 #let body-weight = 300
 #let stroke = 0.75pt
+#let colors = (ops: rgb("#dcfce7"), data: rgb("#fef3c7"))
 
 #let diagram(elements) = {
   set page(width: auto, height: auto, margin: 12pt, fill: white)
@@ -24,7 +25,6 @@
 }
 
 #let record(x, y, w, kind, fields, role: none) = {
-  let colors = (ops: rgb("#dcfce7"), data: rgb("#fef3c7"))
   let fill = if role == none { white } else { colors.at(role) }
   label(x, y - 13, kind, title: true)
   rect((x, -y), (x + w, -y - row * fields.len()), fill: fill, stroke: stroke)
