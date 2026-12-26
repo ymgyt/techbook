@@ -36,3 +36,8 @@ struct socket {
 * `file->f_op` は VFS の操作を受ける `socket_file_ops` を指す。
 * `socket->ops` は IPv4 の stream socket 用の `inet_stream_ops` を指す。
 * `sk->sk_prot` は TCP の実装を持つ `tcp_prot` を指す。
+## TCP socket の埋め込み構造
+
+![TCP socket の先頭を指す 4 つのポインタと、tcp_prot と ipv4_specific への参照](./socket/socket_type_hierarchy.svg)
+
+各構造体の先頭に次の構造体が埋め込まれているため、`sk`、`inet`、`icsk`、`tp` は同じアドレスを指す。

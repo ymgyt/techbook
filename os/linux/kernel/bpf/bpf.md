@@ -37,6 +37,11 @@
 * 引数のpointer先を変更できるか
 * 戻り値の意味
 
+* Attach type
+  * IPv4, IPV6それぞれのbind, connectに接続したい場合を区別する概念
+
+
+
 ## eBPF map
 
 * BPF programからは外部関数呼び出しで利用
